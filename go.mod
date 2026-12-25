@@ -1,13 +1,13 @@
 module github.com/cloudfoundry/terraform-provider-csbsqlserver
 
-go 1.26.4
+go 1.26.7
 
 require (
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
 	github.com/microsoft/go-mssqldb v1.12.0
 	github.com/onsi/ginkgo/v2 v2.35.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.47.3
 )
 
 require (
