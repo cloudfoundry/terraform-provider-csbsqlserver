@@ -7,7 +7,7 @@ require (
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
 	github.com/microsoft/go-mssqldb v1.12.0
 	github.com/onsi/ginkgo/v2 v2.35.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.47.7
 )
 
 require (
